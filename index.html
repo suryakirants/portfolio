@@ -36,46 +36,72 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Suryakiran T S",
-    "url": "https://suryakirants.github.io/portfolio/",
-    "image": "https://suryakirants.github.io/portfolio/assets/images/surya-hero-main.png",
-    "jobTitle": "Cyber Forensics Postgraduate & SOC Analyst",
-    "description": "Cybersecurity professional with an academic background in Cyber Forensics and practical exposure to security operations, threat detection, digital investigations, network security and incident response.",
-    "email": "mailto:suryakirants3157@gmail.com",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Ernakulam",
-      "addressRegion": "Kerala",
-      "addressCountry": "IN"
-    },
-    "alumniOf": [
+    "@graph": [
       {
-        "@type": "CollegeOrUniversity",
-        "name": "KMM College of Arts and Science, Thrikkakara (Mahatma Gandhi University)"
+        "@type": "Person",
+        "@id": "https://suryakirants.github.io/portfolio/#person",
+        "name": "Suryakiran T S",
+        "url": "https://suryakirants.github.io/portfolio/",
+        "image": "https://suryakirants.github.io/portfolio/assets/images/surya-hero-main.png",
+        "jobTitle": "Cyber Forensics Postgraduate & SOC Analyst",
+        "description": "Cybersecurity professional with an academic background in Cyber Forensics and practical exposure to security operations, threat detection, digital investigations, network security and incident response.",
+        "email": "mailto:suryakirants3157@gmail.com",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Ernakulam",
+          "addressRegion": "Kerala",
+          "addressCountry": "IN"
+        },
+        "alumniOf": [
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "KMM College of Arts and Science, Thrikkakara (Mahatma Gandhi University)"
+          }
+        ],
+        "sameAs": [
+          "https://github.com/suryakirants",
+          "https://linkedin.com/in/suryakirants"
+        ],
+        "knowsAbout": [
+          "Cybersecurity",
+          "SOC Operations",
+          "Security Operations Center",
+          "SIEM",
+          "Wazuh",
+          "Splunk",
+          "Digital Forensics",
+          "Cyber Forensics",
+          "DFIR",
+          "Incident Response",
+          "Threat Detection",
+          "Network Security",
+          "Vulnerability Assessment",
+          "Security Monitoring",
+          "Log Analysis",
+          "MITRE ATT&CK"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://suryakirants.github.io/portfolio/#website",
+        "url": "https://suryakirants.github.io/portfolio/",
+        "name": "Suryakiran T S | Cybersecurity Portfolio",
+        "publisher": {
+          "@id": "https://suryakirants.github.io/portfolio/#person"
+        }
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": "https://suryakirants.github.io/portfolio/#profilepage",
+        "url": "https://suryakirants.github.io/portfolio/",
+        "name": "Suryakiran T S | Cybersecurity Analyst | SOC & Digital Forensics Portfolio",
+        "isPartOf": {
+          "@id": "https://suryakirants.github.io/portfolio/#website"
+        },
+        "mainEntity": {
+          "@id": "https://suryakirants.github.io/portfolio/#person"
+        }
       }
-    ],
-    "sameAs": [
-      "https://github.com/suryakirants",
-      "https://linkedin.com/in/suryakirants"
-    ],
-    "knowsAbout": [
-      "Cybersecurity",
-      "SOC Operations",
-      "Security Operations Center",
-      "SIEM",
-      "Wazuh",
-      "Splunk",
-      "Digital Forensics",
-      "Cyber Forensics",
-      "DFIR",
-      "Incident Response",
-      "Threat Detection",
-      "Network Security",
-      "Vulnerability Assessment",
-      "Security Monitoring",
-      "Log Analysis",
-      "MITRE ATT&CK"
     ]
   }
   </script>
